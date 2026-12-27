@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mazedar Family Restaurant — a welcoming dining experience in Bhelsar, Rudauli, Uttar Pradesh.">
+  <title>Mazedar | A Taste of Togetherness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#10100e;--panel:#191916;--gold:#c9a66b;--cream:#f1eadc;--muted:#aaa397}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--cream);font-family:'DM Sans',sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+    .topline{height:3px;background:linear-gradient(90deg,#6d4b23,var(--gold),#f1dfb6,var(--gold))}
+    header{position:absolute;top:3px;left:0;width:100%;z-index:5;border-bottom:1px solid #ffffff24}
+    nav{height:88px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-family:'Cormorant Garamond',serif;font-size:30px;letter-spacing:3px;color:var(--gold);font-weight:600}
+    .brand small{display:block;font:9px 'DM Sans';letter-spacing:4px;color:#e7dfd0;text-align:center;margin-top:-3px}
+    .links{display:flex;gap:30px;font-size:11px;letter-spacing:1.6px;text-transform:uppercase;color:#e6dfd2}
+    .links a:hover{color:var(--gold)}.nav-cta,.btn{border:1px solid var(--gold);padding:13px 20px;color:var(--gold);font-size:10px;letter-spacing:1.8px;text-transform:uppercase;display:inline-block;transition:.25s}
+    .nav-cta:hover,.btn:hover{background:var(--gold);color:#17140f}
+    .hero{min-height:760px;height:100vh;max-height:920px;position:relative;display:flex;align-items:center;background:linear-gradient(90deg,rgba(8,8,7,.92),rgba(8,8,7,.52) 53%,rgba(8,8,7,.25)),url('/static/images/restaurant-view.jpg') center/cover}
+    .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,var(--ink),transparent 28%,transparent 75%,#08080770);pointer-events:none}
+    .hero-content{position:relative;z-index:1;padding-top:80px;max-width:720px}
+    .eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:10px;font-weight:600}
+    h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500}h1{font-size:clamp(58px,8vw,104px);line-height:.91;margin:25px 0}
+    h1 em{color:var(--gold);font-style:normal}.hero p{color:#d4cbbb;line-height:1.9;max-width:490px;font-size:14px;margin-bottom:32px}
+    .hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn.fill{background:var(--gold);color:#15120d}
+    .hero-note{position:absolute;z-index:2;right:5%;bottom:70px;color:#d7c8ac;font-family:'Cormorant Garamond';font-size:19px;writing-mode:vertical-rl;letter-spacing:2px}
+    section{padding:110px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 55px}.section-head h2{font-size:clamp(42px,5vw,62px);margin:13px 0}.section-head p{color:var(--muted);line-height:1.8;font-size:13px}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.intro-photo{height:540px;position:relative}.intro-photo img{width:100%;height:100%;object-fit:cover}.intro-photo:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}
+    .intro-copy h2{font-size:58px;line-height:1;margin:18px 0}.intro-copy p{color:var(--muted);font-size:13px;line-height:2}.stats{display:flex;gap:36px;margin:30px 0}.stat strong{display:block;color:var(--gold);font-family:'Cormorant Garamond';font-size:34px;font-weight:500}.stat span{font-size:9px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+    .dark-section{background:#171714}.menu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.menu-card{background:#20201b;border:1px solid #ffffff12;padding:28px 25px;min-height:200px;transition:.3s}.menu-card:hover{border-color:#a9854d;transform:translateY(-4px)}.menu-card .num{font-size:10px;color:var(--gold);letter-spacing:2px}.menu-card h3{font-size:30px;margin:13px 0 8px}.menu-card p{font-size:12px;color:var(--muted);line-height:1.7;margin:0}
+    .gallery{display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-auto-rows:235px;gap:14px}.gallery figure{margin:0;overflow:hidden;position:relative;background:#29251d}.gallery figure:first-child{grid-row:span 2}.gallery figure:nth-child(4){grid-column:span 2}.gallery img{width:100%;height:100%;object-fit:cover;transition:transform .7s;filter:saturate(.85)}.gallery figure:hover img{transform:scale(1.06)}.gallery figcaption{position:absolute;bottom:0;left:0;right:0;padding:30px 18px 15px;background:linear-gradient(transparent,#000b);font-family:'Cormorant Garamond';font-size:23px}
+    .experience{display:grid;grid-template-columns:1fr 1fr;gap:18px}.experience img{width:100%;height:420px;object-fit:cover}.experience-copy{background:#20201b;padding:55px;display:flex;flex-direction:column;justify-content:center}.experience-copy h2{font-size:49px;line-height:1;margin:18px 0}.experience-copy p{font-size:13px;color:var(--muted);line-height:2}
+    .contact{background:linear-gradient(90deg,#14130f,#201b13);text-align:center}.contact h2{font-size:60px;margin:14px 0}.contact p{color:var(--muted);font-size:13px;line-height:1.9}.contact-details{display:flex;justify-content:center;gap:50px;flex-wrap:wrap;margin:35px 0}.contact-details div{min-width:180px}.contact-details span{display:block;color:var(--gold);font-size:9px;letter-spacing:2px;text-transform:uppercase;margin-bottom:9px}.contact-details strong{font-size:13px;font-weight:400}
+    footer{padding:28px 0;border-top:1px solid #ffffff18;color:#817b70;font-size:10px;letter-spacing:1px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:10;background:#c9a66b;color:#17140f;padding:14px 19px;border-radius:2px;font-size:11px;letter-spacing:1px;box-shadow:0 8px 30px #0008}
+    @media(max-width:760px){nav{height:72px}.links{display:none}.hero{min-height:690px;height:88vh}.hero-note{display:none}section{padding:75px 0}.intro-grid,.experience{grid-template-columns:1fr;gap:40px}.intro-photo{height:390px;margin-right:12px}.intro-copy h2{font-size:48px}.menu-grid{grid-template-columns:1fr 1fr}.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:180px}.gallery figure:first-child{grid-row:span 2}.gallery figure:nth-child(4){grid-column:span 2}.experience img{height:300px}.experience-copy{padding:35px}.contact h2{font-size:47px}}
+    @media(max-width:430px){.menu-grid{grid-template-columns:1fr}.gallery{grid-auto-rows:150px}.brand{font-size:25px}.nav-cta{padding:10px 12px;font-size:9px}}
+  </style>
+</head>
+<body>
+<div class="topline"></div>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">MAZEDAR<small>FAMILY RESTAURANT</small></a>
+  <div class="links"><a href="#story">Our Story</a><a href="#menu">Menu</a><a href="#gallery">Gallery</a><a href="#contact">Find Us</a></div>
+  <a class="nav-cta" href="tel:07785052707">Call to Reserve</a>
+</nav></div></header>
+
+<main>
+  <section class="hero">
+    <div class="wrap"><div class="hero-content">
+      <div class="eyebrow">A warm welcome • Bhelsar, Rudauli</div>
+      <h1>A taste of<br><em>togetherness.</em></h1>
+      <p>Gather around the table at Mazedar Family Restaurant. Discover a relaxed dining atmosphere, flavourful favourites and a welcoming space made for sharing good food.</p>
+      <div class="hero-actions"><a class="btn fill" href="#menu">Explore Our Menu</a><a class="btn" href="#contact">Visit Mazedar</a></div>
+    </div></div>
+    <div class="hero-note">GOOD FOOD · GOOD COMPANY</div>
+  </section>
+
+  <section id="story"><div class="wrap intro-grid">
+    <div class="intro-photo"><img src="/static/images/outdoor-entrance.jpg" alt="Mazedar restaurant outdoor entrance"></div>
+    <div class="intro-copy"><div class="eyebrow">The Mazedar experience</div><h2>Made for moments<br>worth sharing.</h2>
+      <p>From a relaxed family meal to an evening with friends, Mazedar offers a comfortable setting with inviting outdoor spaces, warm interiors and a menu of familiar favourites. Come as you are and make yourself at home.</p>
+      <div class="stats"><div class="stat"><strong>4.0 ★</strong><span>Guest rating</span></div><div class="stat"><strong>212</strong><span>Reviews</span></div><div class="stat"><strong>₹200–400</strong><span>Per person</span></div></div>
+      <a class="btn" href="#contact">Plan Your Visit</a>
+    </div>
+  </div></section>
+
+  <section class="dark-section" id="menu"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">A selection of favourites</div><h2>Discover the menu</h2><p>Explore some of the dishes and categories visible in the restaurant menu. Ask our team for the current selection and prices.</p></div>
+    <div class="menu-grid">
+      <article class="menu-card"><div class="num">01 / NOODLES</div><h3>Veg Noodles</h3><p>Vegetable noodles and classic noodle favourites.</p></article>
+      <article class="menu-card"><div class="num">02 / NOODLES</div><h3>Egg Noodles</h3><p>Egg noodle preparations from the menu board.</p></article>
+      <article class="menu-card"><div class="num">03 / STARTERS</div><h3>Chicken Lollipop</h3><p>A much-loved chicken starter, served as a sharing favourite.</p></article>
+      <article class="menu-card"><div class="num">04 / INDO-CHINESE</div><h3>Chicken Chilly</h3><p>A bold, savoury Indo-Chinese menu favourite.</p></article>
+      <article class="menu-card"><div class="num">05 / INDO-CHINESE</div><h3>Chicken Manchurian</h3><p>A classic choice for lovers of rich, flavourful sauces.</p></article>
+      <article class="menu-card"><div class="num">06 / VEGETARIAN</div><h3>Paneer Chilly</h3><p>A vegetarian Indo-Chinese favourite featuring paneer.</p></article>
+      <article class="menu-card"><div class="num">07 / SOUPS</div><h3>Chicken Soup</h3><p>Warm and comforting soup selection.</p></article>
+      <article class="menu-card"><div class="num">08 / FROM THE OVEN</div><h3>Pizza</h3><p>Pizza favourites, as pictured in the restaurant collection.</p></article>
+      <article class="menu-card"><div class="num">09 / GRILL</div><h3>Grilled Specials</h3><p>Grilled and tandoor-style platters shown in the restaurant photos.</p></article>
+    </div>
+  </div></section>
+
+  <section id="gallery"><div class="wrap">
+    <div class="section-head"><div class="eyebrow">A look around Mazedar</div><h2>Food, spaces & details</h2><p>A glimpse of the dishes, dining spaces and welcoming atmosphere captured at Mazedar Family Restaurant.</p></div>
+    <div class="gallery">
+      <figure><img src="/static/images/mixed-platter.jpg" alt="Mixed grilled platter"><figcaption>Grill & share</figcaption></figure>
+      <figure><img src="/static/images/noodles.jpg" alt="Noodles"><figcaption>Noodle favourites</figcaption></figure>
+      <figure><img src="/static/images/pizza.jpg" alt="Freshly prepared pizza"><figcaption>Pizza time</figcaption></figure>
+      <figure><img src="/static/images/live-grill.jpg" alt="Grilled skewers"><figcaption>Fresh from the grill</figcaption></figure>
+      <figure><img src="/static/images/garden-walkway.jpg" alt="Garden walkway"><figcaption>Outdoor calm</figcaption></figure>
+      <figure><img src="/static/images/private-dining.jpg" alt="Private dining space"><figcaption>Private dining</figcaption></figure>
+      <figure><img src="/static/images/restaurant-interior.jpg" alt="Restaurant seating"><figcaption>Settle in</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section class="dark-section"><div class="wrap experience">
+    <img src="/static/images/dining-area.jpg" alt="Warm restaurant dining area">
+    <div class="experience-copy"><div class="eyebrow">Space to connect</div><h2>Your table is<br>waiting.</h2><p>Enjoy a casual family-friendly atmosphere, outdoor seating and a private dining room. Whether it is a quick bite or a get-together, make Mazedar part of your day.</p><a class="btn" href="tel:07785052707">Speak with our team</a></div>
+  </div></section>
+
+  <section class="contact" id="contact"><div class="wrap">
+    <div class="eyebrow">Come dine with us</div><h2>Find your way to Mazedar.</h2>
+    <p>We look forward to welcoming you. For the latest menu, availability and opening details, please contact the restaurant directly.</p>
+    <div class="contact-details">
+      <div><span>Visit</span><strong>Beside Naresh Hotel, Bhelsar,<br>Rudauli, Uttar Pradesh 224116</strong></div>
+      <div><span>Call</span><strong><a href="tel:07785052707">077850 52707</a></strong></div>
+      <div><span>Dining</span><strong>Family-friendly · Outdoor seating<br>Private dining room</strong></div>
+      <div><span>Hours shown in listing</span><strong>Closes at 12:00 AM</strong></div>
+    </div>
+    <a class="btn fill" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Mazedar+Family+Restaurant+Bhelsar+Rudauli">Get Directions</a>
+    <a class="btn" href="tel:07785052707">Call Restaurant</a>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 MAZEDAR FAMILY RESTAURANT</span><span>GOOD FOOD · GOOD COMPANY · BHELSAR</span></div></footer>
+<a class="whatsapp" href="https://wa.me/917785052707" target="_blank" rel="noopener">WHATSAPP US ↗</a>
+</body></html>
